@@ -1,0 +1,22 @@
+{
+    "name": "cobalt2-steel",
+    "displayName": "Cobalt2 Steel",
+    "description": "Steel Blue variant of Cobalt2",
+    "version": "0.0.1",
+    "publisher": "user",
+    "engines": {
+        "vscode": "^1.0.0"
+    },
+    "categories": [
+        "Themes"
+    ],
+    "contributes": {
+        "themes": [
+            {
+                "label": "Cobalt2 Steel",
+                "uiTheme": "vs-dark",
+                "path": "./themes/cobalt2-steel.json"
+            }
+        ]
+    }
+}
